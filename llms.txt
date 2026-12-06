@@ -1,0 +1,14 @@
+# outbox-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [outbox-kit](https://docs.rs/outbox-kit): v?, 
+
+## Docs
+
+- [outbox-kit site](https://outbox-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/outbox-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
