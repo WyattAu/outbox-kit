@@ -1,10 +1,10 @@
 # outbox-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Transactional outbox for Rust: durable event envelopes, at-least-once dispatch with breaker-aware backoff, replay after restart. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [outbox-kit](https://docs.rs/outbox-kit): v?, 
+- [outbox-kit](https://docs.rs/outbox-kit): v0.2.2, Transactional outbox for Rust: durable event envelopes, at-least-once dispatch with breaker-aware backoff, replay after restart
 
 ## Docs
 
