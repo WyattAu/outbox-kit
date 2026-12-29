@@ -5,3 +5,27 @@
 criteria = "safe-to-deploy"
 version = "0.2.0"
 notes = "WyattAu first-party crate; 0.2.0 adds the Postgres store (FOR UPDATE SKIP LOCKED claiming, status state machine, dead-letter table), the OutboxStore dead-letter surface, dispatch metrics via metrics-kit 0.2, and FetchBatch adaptive tuning — reviewed as the original in-tree implementation."
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.157"
+notes = "fleet serde lock refresh (RS3)"
